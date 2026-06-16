@@ -1,0 +1,13 @@
+mangodb shell
+mangodb compass(GUI)
+mangodb atlas(cloud)
+stored in the form of json..
+show db to show all the dbs
+db to know the present db
+use collegedb to shift to new db
+db.createCollection("students") to create structure
+db.students.insertOne({name:"Prudhvi",})
+db.students.insertMany([{},{}])
+db.students.find() to show all the collections in the current db
+db.students.delete({})
+db.students.updateOne({name:"Siva ram"},{$set:{deparment:"IT"}}) to update one

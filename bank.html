@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Loan Eligibility Checker</title>
+    <link rel="stylesheet" href="bank.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Loan Eligibility Checker</h1>
+
+    <input type="text" id="name" placeholder="Customer Name">
+
+    <input type="number" id="age" placeholder="Age">
+
+    <input type="number" id="income" placeholder="Monthly Income">
+
+    <input type="number" id="creditScore" placeholder="Credit Score">
+
+    <input type="number" id="existingLoan" placeholder="Existing Loan Amount">
+
+    <input type="number" id="requestedLoan" placeholder="Requested Loan Amount">
+
+    <select id="employment">
+        <option value="">Employment Status</option>
+        <option value="employed">Employed</option>
+        <option value="self-employed">Self Employed</option>
+        <option value="unemployed">Unemployed</option>
+    </select>
+
+    <button onclick="checkLoan()">
+        Check Eligibility
+    </button>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="bank.js"></script>
+
+</body>
+</html>
